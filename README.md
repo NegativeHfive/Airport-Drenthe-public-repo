@@ -50,20 +50,7 @@ src/main/resources/
 ├── static/             # CSS, JS, Images
 └── application.properties
 ```
-## How to Run
-### Prerequisites
 
-- Java 21+
-- PostgreSQL (running on port 5432)
-- Maven
-
-#### Setup
-
-- Make sure you have **Docker** and **Docker Compose** installed.
-- Clone the repositoryBashgit clone https://github.com/NegativeHfive/drenthe.git
-- cd drenthe
-- run docker-compose up --build
-- Open your browser: http://localhost:8080
 
   ## Screenshots
 
